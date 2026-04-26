@@ -85,7 +85,9 @@ module.exports = function (app) {
         app.debug
       )
     }
-    debug(JSON.stringify(parsedPolars, null, 2))
+    if (debug.enabled) {
+      debug(JSON.stringify(parsedPolars, null, 2))
+    }
     started = true
   }
 
